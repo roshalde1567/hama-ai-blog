@@ -1,0 +1,29 @@
+# 하마의 AI 실전 노트
+
+초보·맘카페·선생님·직장인을 위한 쉬운 AI 활용 4컷 만화 & 실전 가이드 정적 블로그.
+
+- 사이트 주소: https://roshalde1567.github.io/hama-ai-blog/
+- 호스팅: GitHub Pages (`main` 브랜치 루트, Jekyll 미사용 — `.nojekyll`)
+
+## 구성
+
+| 경로 | 내용 |
+|---|---|
+| `index.html` | 메인 페이지 |
+| `posts/01-ai-prompt-3rules.html` | 1화 가이드 — 챗GPT 질문하는 법 3가지 |
+| `posts/02-blog-first-line.html` | 2화 가이드 — AI 글의 첫 문장 고치기 |
+| `about.html` | 소개 |
+| `privacy.html` | 개인정보처리방침 (Google AdSense 쿠키 안내 포함) |
+| `contact.html` | 문의 (wgs18roshalde@gmail.com) |
+| `sitemap.xml` / `robots.txt` | 검색엔진 등록용 |
+| `assets/` | 스타일시트, 파비콘, 4컷 만화 이미지(원본 PNG + 카드용 WebP 썸네일) |
+
+## 새 글 추가하기
+
+1. `posts/`에 HTML 파일을 만들고 `assets/style.css`를 링크합니다. (경로: `../assets/style.css`)
+2. `index.html`의 글 카드 목록과 `sitemap.xml`에 추가합니다.
+3. 상대 경로를 유지하면 `https://roshalde1567.github.io/hama-ai-blog/` 하위 경로에서 그대로 동작합니다.
+
+## 광고
+
+Google AdSense 승인 전 단계입니다. 승인 후 `ads.txt`와 광고 스크립트를 추가합니다.
