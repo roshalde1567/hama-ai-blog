@@ -700,6 +700,50 @@ li code {
   line-height: 1.6;
 }
 
+.post-body .checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.post-body .checklist li {
+  position: relative;
+  padding-left: 1.75em;
+  margin: 0.55em 0;
+}
+
+.post-body .checklist li::before {
+  content: "☐";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--brand);
+  font-weight: 800;
+}
+
+.related-links {
+  margin: 28px 0 0;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.related-links p {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.post-body .related-links ul {
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.related-links li {
+  margin: 0.35em 0;
+}
+
 /* ---------- 일반 페이지 ---------- */
 
 .page {

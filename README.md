@@ -12,6 +12,10 @@
 | `index.html` | 메인 페이지 |
 | `posts/01-ai-prompt-3rules.html` | 1화 가이드 — 챗GPT 질문하는 법 3가지 |
 | `posts/02-blog-first-line.html` | 2화 가이드 — AI 글의 첫 문장 고치기 |
+| `posts/03-notice-10min.html` | 3화 가이드 — 학원·학교 안내문 3줄 공식 |
+| `posts/04-roblox-meme.html` | 4화 가이드 — 아이 말 통역하는 AI 3줄 공식 |
+| `posts/05-gpt-vs-gemini.html` | 5화 가이드 — 챗GPT vs 제미나이, 무료로 나눠 쓰는 조합 |
+| `posts/06-sidehustle-zero.html` | 6화 가이드 — 쿠팡·디지털 부업, 초보가 놓치는 1가지 |
 | `about.html` | 소개 |
 | `privacy.html` | 개인정보처리방침 (Google AdSense 쿠키 안내 포함) |
 | `contact.html` | 문의 (wgs18roshalde@gmail.com) |
