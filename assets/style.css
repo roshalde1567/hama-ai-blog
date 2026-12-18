@@ -292,11 +292,11 @@ a:hover {
 }
 
 .post-card .thumb {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 1 / 1;
   width: 100%;
-  object-fit: cover;
-  object-position: center 22%;
-  background: var(--surface-2);
+  object-fit: contain;
+  object-position: center;
+  background: #f8fafc;
 }
 
 .post-card .card-body {
