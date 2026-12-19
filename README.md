@@ -17,6 +17,7 @@
 | `posts/05-gpt-vs-gemini.html` | 5화 가이드 — 챗GPT vs 제미나이, 무료로 나눠 쓰는 조합 |
 | `posts/06-sidehustle-zero.html` | 6화 가이드 — 쿠팡·디지털 부업, 초보가 놓치는 1가지 |
 | `posts/07-small-file-checklist.html` | 7화 가이드 — 작은 파일 1개, 초보가 오늘 만드는 체크리스트 3가지 |
+| `posts/08-publish-3places.html` | 8화 가이드 — 작은 파일 1장, 초보가 오늘 공개하는 3곳 |
 | `about.html` | 소개 |
 | `privacy.html` | 개인정보처리방침 (Google AdSense 쿠키 안내 포함) |
 | `contact.html` | 문의 (wgs18roshalde@gmail.com) |
