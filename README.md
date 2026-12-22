@@ -22,6 +22,7 @@
 | `posts/10-homework-ai-debate.html` | 10화 가이드 — 초등 아이 숙제 AI 활용, 엄마 vs 아빠 찬반 정리와 3줄 기준 |
 | `posts/11-teen-tease-reply-ai.html` | 11화 가이드 — 사춘기 아들 엄마 놀리기, 화내기 전에 AI로 유쾌하게 받아치는 3줄 |
 | `posts/12-dad-ai-4tips.html` | 12화 가이드 — 초등 아빠 되고 깨달은 AI 활용법 4가지, 왕초보 부모 실전 루틴 |
+| `posts/13-parent-notice-check.html` | 13화 가이드 — 학부모 단톡방 공지 보내기 1분 전, 선생님·총무 부모 실수 줄이는 AI 점검 4가지 |
 | `posts/mossbound-sentinel-making.html` | AI 3D 제작기 — Meshy로 수호상 소품 15종 뽑아 Blender에서 나누기 (실측 16메시 44,000 tris) |
 | `about.html` | 소개 |
 | `privacy.html` | 개인정보처리방침 (Google AdSense 쿠키 안내 포함) |
