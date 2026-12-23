@@ -24,6 +24,7 @@
 | `posts/12-dad-ai-4tips.html` | 12화 가이드 — 초등 아빠 되고 깨달은 AI 활용법 4가지, 왕초보 부모 실전 루틴 |
 | `posts/13-parent-notice-check.html` | 13화 가이드 — 학부모 단톡방 공지 보내기 1분 전, 선생님·총무 부모 실수 줄이는 AI 점검 4가지 |
 | `posts/14-dad-diary-prep.html` | 14화 가이드 — 녹색어머니·준비물 전쟁에 AI 써 본 날, 아빠의 생활 일기 3단계 정리 |
+| `posts/15-two-kids-ai-tone.html` | 15화 가이드 — 같은 질문에 첫째 vs 둘째 반응이 이렇게 다르네, 두 아이 눈높이 맞추는 AI 한 줄 |
 | `posts/mossbound-sentinel-making.html` | AI 3D 제작기 — Meshy로 수호상 소품 15종 뽑아 Blender에서 나누기 (실측 16메시 44,000 tris) |
 | `about.html` | 소개 |
 | `privacy.html` | 개인정보처리방침 (Google AdSense 쿠키 안내 포함) |
